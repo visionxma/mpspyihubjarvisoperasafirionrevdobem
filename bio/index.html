@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MP SPY — Links</title>
+<meta name="description" content="MP SPY · Hackeando ofertas. Entre no grupo grátis e acompanhe nas redes." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --green-300: #6ee7b7; --green-400: #34d399; --green-500: #10b981; --green-600: #059669;
+    --bg: #0a140f; --text: #f1f6f3; --text-dim: #9fb3a8; --border: rgba(255,255,255,0.1);
+  }
+  body {
+    font-family: 'Manrope', system-ui, sans-serif; background: var(--bg); color: var(--text);
+    min-height: 100vh; min-height: 100dvh; -webkit-font-smoothing: antialiased;
+    display: flex; justify-content: center; padding: 40px 20px;
+  }
+
+  /* fundo hacker */
+  body::before {
+    content: ""; position: fixed; inset: 0; z-index: -2; pointer-events: none;
+    background:
+      radial-gradient(110% 70% at 50% -10%, rgba(16,185,129,0.18), transparent 60%),
+      radial-gradient(90% 60% at 50% 110%, rgba(5,150,105,0.14), transparent 60%),
+      linear-gradient(rgba(52,211,153,0.045) 1px, transparent 1px) 0 0 / 100% 40px,
+      linear-gradient(90deg, rgba(52,211,153,0.045) 1px, transparent 1px) 0 0 / 40px 100%,
+      var(--bg);
+  }
+  body::after {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.5;
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='200'%3E%3Ctext x='8' y='20' font-family='monospace' font-size='13' fill='%2334d399' fill-opacity='0.10'%3E1001%3C/text%3E%3Ctext x='80' y='60' font-family='monospace' font-size='13' fill='%2334d399' fill-opacity='0.08'%3E0110%3C/text%3E%3Ctext x='24' y='110' font-family='monospace' font-size='13' fill='%2334d399' fill-opacity='0.09'%3E1100%3C/text%3E%3Ctext x='104' y='150' font-family='monospace' font-size='13' fill='%2334d399' fill-opacity='0.07'%3E0101%3C/text%3E%3Ctext x='48' y='190' font-family='monospace' font-size='13' fill='%2334d399' fill-opacity='0.10'%3E1011%3C/text%3E%3C/svg%3E"),
+      repeating-linear-gradient(rgba(0,0,0,0) 0 2px, rgba(0,0,0,0.18) 2px 3px);
+  }
+
+  .wrap { width: 100%; max-width: 420px; text-align: center; }
+
+  /* logo / avatar */
+  .logo-mark {
+    width: 84px; height: 84px; margin: 0 auto 18px; border-radius: 22px;
+    background: linear-gradient(135deg, var(--green-400), var(--green-600));
+    display: grid; place-items: center;
+    box-shadow: 0 16px 40px -12px rgba(16,185,129,0.55);
+  }
+  .logo-mark svg { width: 48px; height: 48px; }
+
+  .logo-name { font-family: 'Bebas Neue', sans-serif; font-size: 2.6rem; line-height: 1; letter-spacing: 0.03em; }
+  .logo-name .accent { color: var(--green-400); }
+  .logo-tag {
+    font-family: 'Manrope', sans-serif; font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.35em; color: var(--text-dim); margin-top: 6px; text-transform: uppercase;
+  }
+  .desc { color: var(--text-dim); font-size: 0.95rem; margin: 16px auto 30px; max-width: 320px; }
+
+  /* links */
+  .links { display: flex; flex-direction: column; gap: 14px; }
+  .link {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 20px; border-radius: 14px; text-decoration: none;
+    border: 1px solid var(--border); background: rgba(255,255,255,0.04);
+    color: var(--text); font-weight: 600; font-size: 1rem;
+    transition: transform 0.16s, border-color 0.16s, background 0.16s;
+  }
+  .link:hover { transform: translateY(-2px); border-color: var(--green-400); background: rgba(16,185,129,0.08); }
+  .link .icon { width: 24px; height: 24px; flex-shrink: 0; stroke: currentColor; stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+  .link .label { flex: 1; text-align: left; }
+  .link .arrow { width: 18px; height: 18px; color: var(--text-dim); stroke: currentColor; stroke-width: 2; fill: none; }
+
+  /* destaque do grupo */
+  .link.primary {
+    background: linear-gradient(135deg, var(--green-400), var(--green-600));
+    color: #04241a; border-color: transparent; font-weight: 800;
+    box-shadow: 0 12px 34px -12px rgba(16,185,129,0.6);
+  }
+  .link.primary .arrow { color: #04241a; }
+  .link.whatsapp .icon { color: #25D366; }
+  .link.primary.whatsapp .icon { color: #04241a; }
+  .link.instagram .icon { color: #E1306C; }
+
+  footer { margin-top: 34px; color: var(--text-dim); font-size: 0.78rem; }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="logo-mark">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <g stroke="#06231a" stroke-width="2.6" stroke-linecap="round" fill="none">
+          <circle cx="24" cy="24" r="13"/><circle cx="24" cy="24" r="5"/>
+          <path d="M24 3v7"/><path d="M24 38v7"/><path d="M3 24h7"/><path d="M38 24h7"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="logo-name">MP<span class="accent"> SPY</span></div>
+    <div class="logo-tag">Hackeando ofertas</div>
+    <p class="desc">Encontre ofertas, funis e anúncios validados antes da maioria do mercado.</p>
+
+    <nav class="links">
+      <a class="link primary whatsapp" href="https://chat.whatsapp.com/GIs6iU7NvVD2Wg8Lmgvk58" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-4-1L3 21l2-5.5a8.38 8.38 0 0 1-1-4A8.5 8.5 0 0 1 12.5 3 8.38 8.38 0 0 1 21 11.5z"/></svg>
+        <span class="label">Entrar no grupo grátis</span>
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+
+      <a class="link instagram" href="https://instagram.com/mp.spyy" target="_blank" rel="noopener">
+        <svg class="icon" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+        <span class="label">Instagram @mp.spyy</span>
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+
+      <a class="link" href="../index.html">
+        <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+        <span class="label">Conhecer o MP SPY</span>
+        <svg class="arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </nav>
+
+    <footer>© 2026 MP SPY · Hackeando ofertas</footer>
+  </main>
+</body>
+</html>
